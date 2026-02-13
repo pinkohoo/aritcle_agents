@@ -11,3 +11,4 @@ vault/
 vault_test/
 *.md
 !README.md
+!references/**/*.md
