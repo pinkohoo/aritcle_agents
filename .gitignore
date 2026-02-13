@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+*.log
+.DS_Store
+vault/
+vault_test/
+*.md
+!README.md
